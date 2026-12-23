@@ -13,30 +13,30 @@ This repository contains the code and resources for a customer segmentation proj
 * Deployment of a web application using Streamlit
 
 # Data Preprocessing
-![project_!](https://github.com/user-attachments/assets/796643dd-a8a7-4b08-9a5b-94f53e66d67a)
+![project_!](docs/images/feature-distributions.png)
 
-![Project_2](https://github.com/user-attachments/assets/603d1244-ba64-45e3-b7bd-41384ebdb2a4)
+![Project_2](docs/images/balance-purchases.png)
 
-![project_3](https://github.com/user-attachments/assets/d92ff0a2-cd76-4b5b-9feb-175fb2183923)
+![project_3](docs/images/correlations.png)
 
-![project_4](https://github.com/user-attachments/assets/d0c0036d-f0ca-403b-b6f7-b95252ca966e)
+![project_4](docs/images/tenure.png)
 
-![project_5](https://github.com/user-attachments/assets/9d128661-8de3-4882-8a01-a531aeb118e1)
+![project_5](docs/images/credit-limit.png)
 
 
 # Algorithms Analysis
 
-<img width="832" alt="Screenshot 2024-09-22 at 12 47 01 PM" src="https://github.com/user-attachments/assets/eece3a2a-5f0c-4fe8-81c8-e59dd9b03ca8">
+<img width="832" alt="Screenshot 2024-09-22 at 12 47 01 PM" src="docs/images/model-comparison.png">
 
 # Deployment on Web
 
-<img width="854" alt="Screenshot 2024-09-22 at 12 48 43 PM" src="https://github.com/user-attachments/assets/5b4614b2-3295-4c3b-98bc-daf93200060d">
+<img width="854" alt="Screenshot 2024-09-22 at 12 48 43 PM" src="docs/images/app-input.png">
 
-<img width="840" alt="Screenshot 2024-09-22 at 12 48 54 PM" src="https://github.com/user-attachments/assets/c64c5ec4-ae1d-4dce-a24f-5c37902341e0">
+<img width="840" alt="Screenshot 2024-09-22 at 12 48 54 PM" src="docs/images/app-results.png">
 
-<img width="855" alt="Screenshot 2024-09-22 at 12 49 04 PM" src="https://github.com/user-attachments/assets/0b420cc2-f5de-4080-9ec5-97d7147fa13f">
+<img width="855" alt="Screenshot 2024-09-22 at 12 49 04 PM" src="docs/images/app-histogram.png">
 
-<img width="840" alt="Screenshot 2024-09-22 at 12 49 12 PM" src="https://github.com/user-attachments/assets/bd633d31-43dd-4258-ab64-3b8b60ad5b7f">
+<img width="840" alt="Screenshot 2024-09-22 at 12 49 12 PM" src="docs/images/app-scatter.png">
 
 # Prerequisites
 * Python
@@ -69,4 +69,10 @@ KMeans clustering algorithm is used to segment the customers into different grou
 * KMeans Clustering in Scikit-learn
 * Streamlit Documentation
 # License
-This project is licensed under the MIT License. See the LICENSE file for details.
+The original README identifies the project license as MIT. Neither the source snapshot nor the linked upstream snapshot included a separate LICENSE file.
+
+## Credits and sources
+
+The app, notebooks, models and related files match [shubham5027/Customer-Segmentation-Machine-Learning-](https://github.com/shubham5027/Customer-Segmentation-Machine-Learning-/tree/eab582913f70b9583d3eb627b8ef9c29d6bb6f14). The input file `Customer Data.csv` is Arjun Bhasin’s [Credit Card Dataset for Clustering](https://www.kaggle.com/datasets/arjunbhasin2013/ccdata), published under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The cluster assignments are in `cluster_customer_data.csv`.
+
+[Source snapshot](https://github.com/Sayed-Mahdi/Customer_Segmentation/tree/f4a94d91c21501d8c155c7f42fa88d54c2450876) · The original Git history records commits by Shankar Gurjar.
